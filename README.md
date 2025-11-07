@@ -103,6 +103,12 @@ dotnet run
 http://localhost:5265
 ```
 
+### Baixe a extensão no VS Code para visualizar o banco:
+
+```sh
+SQLite -- alexcvzz
+```
+
 ---
 
 ## 👨‍💻 Desenvolvido por
