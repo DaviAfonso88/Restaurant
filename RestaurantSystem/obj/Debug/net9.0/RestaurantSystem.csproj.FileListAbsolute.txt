@@ -323,3 +323,4 @@ C:\Users\davia\OneDrive\Documentos\Developement\Restaurant\RestaurantSystem\obj\
 C:\Users\davia\OneDrive\Documentos\Developement\Restaurant\RestaurantSystem\obj\Debug\net9.0\RestaurantSystem.pdb
 C:\Users\davia\OneDrive\Documentos\Developement\Restaurant\RestaurantSystem\obj\Debug\net9.0\RestaurantSystem.genruntimeconfig.cache
 C:\Users\davia\OneDrive\Documentos\Developement\Restaurant\RestaurantSystem\obj\Debug\net9.0\ref\RestaurantSystem.dll
+C:\Users\davia\OneDrive\Documentos\Developement\Restaurant\restaurantsystem\obj\Debug\net9.0\RestaurantSystem.sourcelink.json

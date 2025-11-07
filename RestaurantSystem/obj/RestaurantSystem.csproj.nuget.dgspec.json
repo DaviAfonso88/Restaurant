@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\RestaurantSystem.csproj": {}
+    "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\RestaurantSystem.csproj": {}
   },
   "projects": {
-    "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\RestaurantSystem.csproj": {
+    "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\RestaurantSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\RestaurantSystem.csproj",
+        "projectUniqueName": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\RestaurantSystem.csproj",
         "projectName": "RestaurantSystem",
-        "projectPath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\RestaurantSystem.csproj",
+        "projectPath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\RestaurantSystem.csproj",
         "packagesPath": "C:\\Users\\davia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\obj\\",
+        "outputPath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\davia\\AppData\\Roaming\\NuGet\\NuGet.Config"

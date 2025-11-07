@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7VoW9M7sBSQ=",
+  "dgSpecHash": "bfF08GPRsLc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\restaurantsystem\\RestaurantSystem.csproj",
+  "projectFilePath": "C:\\Users\\davia\\OneDrive\\Documentos\\Developement\\Restaurant\\RestaurantSystem\\RestaurantSystem.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\davia\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\davia\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
