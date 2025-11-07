@@ -1,0 +1,22 @@
+@model IEnumerable<RestaurantSystem.Models.Order>
+
+<h2>Histórico</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr><th>#</th><th>Produto</th><th>Qtd</th><th>Mesa</th><th>Solicitante</th><th>Data</th></tr>
+    </thead>
+    <tbody>
+    @foreach (var o in Model)
+    {
+        <tr>
+            <td>@o.Id</td>
+            <td>@o.Product.Name</td>
+            <td>@o.Quantity</td>
+            <td>@o.Table</td>
+            <td>@o.Applicant</td>
+            <td>@o.Data.ToString("g")</td>
+        </tr>
+    }
+    </tbody>
+</table>

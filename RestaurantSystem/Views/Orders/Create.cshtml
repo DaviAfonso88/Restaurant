@@ -1,0 +1,32 @@
+@model RestaurantSystem.Models.Order
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewData[index: "Title"] = "Novo Pedido";
+}
+
+<h2>Novo Pedido</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">Produto</label>
+        <select asp-for="ProductId" asp-items="ViewBag.Products" class="form-select"></select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Quantidade</label>
+        <input asp-for="Quantity" class="form-control" type="number" min="1" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mesa</label>
+        <input asp-for="Table" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Solicitante</label>
+        <input asp-for="Applicant" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+</form>

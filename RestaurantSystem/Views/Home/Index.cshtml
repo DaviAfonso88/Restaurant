@@ -1,0 +1,163 @@
+﻿@model IEnumerable<RestaurantSystem.Models.Order>
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+<div class="container my-4">
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h4 class="mb-0">Novo Pedido</h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="CreateOrder" method="post">
+                <div class="row mb-3">
+                    <div class="col-12 col-md-6 mb-3 mb-md-0">
+                        <label class="form-label">Nome do Cliente</label>
+                        <input class="form-control" name="Applicant" required />
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label">Mesa</label>
+                        <input class="form-control" name="Table" required />
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-12 col-md-8 mb-3 mb-md-0">
+                        <label class="form-label">Produto</label>
+                        <select class="form-select" name="ProductId" required>
+                            <option value="">Selecione um produto</option>
+                            @if (ViewBag.Products != null)
+                            {
+                                foreach (var produto in ViewBag.Products as SelectList)
+                                {
+                                    <option value="@produto.Value">@produto.Text</option>
+                                }
+                            }
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label class="form-label">Quantidade</label>
+                        <input class="form-control" type="number" name="Quantity" min="1" value="1" required />
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-success w-100">
+                    <i class="bi bi-send"></i> Enviar Pedido
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cozinha -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h4 class="mb-0">Cozinha - Pedidos</h4>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Produto</th>
+                            <th>Mesa</th>
+                            <th>Qtd</th>
+                            <th>Solicitante</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Where(o => o.Section == "Cozinha" && o.Status != "Entregue"))
+                        {
+                            <tr>
+                                <td>@item.Product.Name</td>
+                                <td>@item.Table</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Applicant</td>
+                                <td><span class="badge bg-warning text-dark">@item.Status</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copa -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h4 class="mb-0">Copa - Pedidos</h4>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Produto</th>
+                            <th>Mesa</th>
+                            <th>Qtd</th>
+                            <th>Solicitante</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Where(o => o.Section == "Copa" && o.Status != "Entregue"))
+                        {
+                            <tr>
+                                <td>@item.Product.Name</td>
+                                <td>@item.Table</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Applicant</td>
+                                <td><span class="badge bg-warning text-dark">@item.Status</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Histórico -->
+    <div class="card shadow-sm">
+        <div class="card-header bg-secondary text-white">
+            <h4 class="mb-0">Histórico de Pedidos</h4>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Produto</th>
+                            <th>Mesa</th>
+                            <th>Qtd</th>
+                            <th>Solicitante</th>
+                            <th>Seção</th>
+                            <th>Status</th>
+                            <th>Data</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.OrderByDescending(o => o.Data))
+                        {
+                            <tr>
+                                <td>@item.Id</td>
+                                <td>@item.Product.Name</td>
+                                <td>@item.Table</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Applicant</td>
+                                <td>@item.Section</td>
+                                <td>
+                                    @if (item.Status == "Entregue")
+                                    {
+                                        <span class="badge bg-success">@item.Status</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning text-dark">@item.Status</span>
+                                    }
+                                </td>
+                                <td>@item.Data.ToString("g")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
